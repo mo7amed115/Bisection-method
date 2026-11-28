@@ -1,2 +1,24 @@
-# Bisection-method
-Bisection Method Definition The bisection method is used to find the roots of a polynomial equation. It separates the interval and subdivides the interval in which the root of the equation lies. The principle behind this method is the intermediate theorem for continuous functions.  It works by narrowing the gap between the positive and negative intervals until it closes in on the correct answer.  This method narrows the gap by taking the average of the positive and negative intervals. It is a simple method and it is relatively slow. The bisection method is also known as interval halving method, root-finding method, binary search method or dichotomy method.  this code have a Function for get in which interval we can have a root , a Function to approximate the value of approximation for the function .
+# Bisection Method (C++)
+
+A C++ implementation of the bisection method for finding a root of a polynomial equation in a given interval.
+
+## How it works
+
+The bisection method uses the intermediate value theorem: if `f(a)` and `f(b)` have opposite signs, a root lies between them. The interval is halved repeatedly, keeping the half where the sign change is, until the interval is smaller than the required tolerance.
+
+## What the code does
+
+- `interval()` — scans a range and returns a sub-interval where the function changes sign, so you know a root is inside it.
+- `approximation()` — bisects that interval until the result is within the required accuracy.
+- `main()` — sets the function, the search range and the tolerance, then prints the approximate root.
+
+## Run it
+
+```bash
+g++ -O2 main.cpp -o bisection
+./bisection
+```
+
+## Stack
+
+C++ (standard library only)
